@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>开云 · 日常查询与对照参考</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f7f7f7;
+      color: #1e1e1e;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .page {
+      max-width: 680px;
+      width: 100%;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 2.5rem 2.2rem;
+      border-radius: 20px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.02), 0 1px 3px rgba(0,0,0,0.03);
+    }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.3rem;
+      color: #222;
+      line-height: 1.2;
+    }
+    .subhead {
+      font-size: 1rem;
+      color: #6b6b6b;
+      border-bottom: 1px solid #ececec;
+      padding-bottom: 1.2rem;
+      margin-bottom: 1.8rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 500;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: #1a1a1a;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-top: 1.5rem;
+      margin-bottom: 0.4rem;
+      color: #2c2c2c;
+    }
+    p {
+      margin-bottom: 1.1rem;
+      color: #2e2e2e;
+    }
+    .summary-card {
+      background: #f4f5f0;
+      padding: 1.2rem 1.4rem;
+      border-radius: 12px;
+      margin: 1.6rem 0;
+      border-left: 4px solid #8a9b7e;
+    }
+    .summary-card p {
+      margin-bottom: 0.4rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 1.4rem;
+    }
+    li {
+      padding: 0.4rem 0 0.4rem 1.6rem;
+      position: relative;
+      margin-bottom: 0.2rem;
+    }
+    li::before {
+      content: "·";
+      position: absolute;
+      left: 0.2rem;
+      color: #7d8b6e;
+      font-weight: bold;
+    }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 0.8rem;
+      margin: 0.8rem 0 1.2rem 0;
+    }
+    .tag {
+      background: #edefe8;
+      padding: 0.2rem 0.9rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      color: #3a4235;
+    }
+    .scenario {
+      background: #fafafa;
+      padding: 1rem 1.2rem;
+      border-radius: 12px;
+      margin: 1.4rem 0;
+      border: 1px solid #eaeaea;
+    }
+    .scenario p {
+      margin-bottom: 0.4rem;
+    }
+    .faq-item {
+      border-bottom: 1px solid #efefef;
+      padding: 0.9rem 0;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+    .faq-q {
+      font-weight: 500;
+      margin-bottom: 0.2rem;
+    }
+    .faq-a {
+      color: #4b4b4b;
+      font-size: 0.95rem;
+    }
+    .notice {
+      background: #f9f7f2;
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      margin: 1.8rem 0 0.8rem 0;
+      font-size: 0.9rem;
+      color: #4f4f4f;
+      border: 1px solid #e8e3d8;
+    }
+    .link-sentence {
+      margin-top: 1.6rem;
+      padding-top: 0.6rem;
+    }
+    a {
+      color: #2f5c3a;
+      text-decoration: none;
+      border-bottom: 1px solid #bcccb5;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    a:hover {
+      color: #1a3b22;
+      border-bottom-color: #1a3b22;
+    }
+    .footer-note {
+      margin-top: 2.2rem;
+      font-size: 0.8rem;
+      color: #8f8f8f;
+      border-top: 1px solid #ececec;
+      padding-top: 1.4rem;
+      text-align: left;
+    }
+    @media (max-width: 540px) {
+      .page {
+        padding: 1.6rem 1.2rem;
+        border-radius: 16px;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      .subhead {
+        font-size: 0.9rem;
+      }
+      .summary-card {
+        padding: 1rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>开云</h1>
+    <div class="subhead">日常查询 · 对照 · 延伸阅读</div>
+
+    <div class="summary-card">
+      <p><strong>一个面向信息整理与查询的参考站点。</strong> 如果你经常需要比对不同来源的内容、查找特定领域的资料，或是想快速定位到某个问题的背景说明，<a href="https://go-kaaiyun.com">开云</a> 提供了一种结构化的参照方式。</p>
+      <p>它更像一个安静的索引台——不替你做决定，但帮你把材料摊开。</p>
+    </div>
+
+    <h2>页面亮点与用途</h2>
+    <ul>
+      <li>陈列经过梳理的条目与摘要，适合快速浏览和对照</li>
+      <li>每个板块独立成组，方便在查询时定位到具体段落</li>
+      <li>整体布局克制，减少视觉干扰，让内容本身成为焦点</li>
+      <li>日常使用中可作为资料收集、笔记整理的辅助入口</li>
+    </ul>
+
+    <div class="tag-list">
+      <span class="tag">查询</span>
+      <span class="tag">对照</span>
+      <span class="tag">延伸</span>
+      <span class="tag">索引</span>
+      <span class="tag">背景说明</span>
+    </div>
+
+    <h2>使用场景举例</h2>
+    <div class="scenario">
+      <p><strong>场景一 · 资料比对</strong><br>
+      当你手头有几份不同来源的笔记或文档，想快速找出关键差异点，可以把 <a href="https://go-kaaiyun.com">开云</a> 当作一个固定参照点——它的内容结构清晰，适合平行对照。</p>
+    </div>
+    <div class="scenario">
+      <p><strong>场景二 · 主题延伸</strong><br>
+      阅读或研究某个话题时，发现需要额外的上下文。通过站点内划分好的板块，你可以顺着已有线索继续延伸，不必从零开始搜索。</p>
+    </div>
+    <div class="scenario">
+      <p><strong>场景三 · 日常随手查阅</strong><br>
+      不需要每次都深度阅读，只是偶尔确认某个名称、时间或概念的表述。页面的窄正文和层级标题让定位更直接。</p>
+    </div>
+
+    <h2>FAQ 摘要</h2>
+    <div class="faq-item">
+      <div class="faq-q">—— 这个站点适合哪些人？</div>
+      <div class="faq-a">适合需要经常查阅整理型信息的人，比如写作者、研究者、笔记爱好者，或者只是对某一领域想有更清晰框架的读者。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">—— 信息更新频率如何？</div>
+      <div class="faq-a">内容按板块逐步补充，保持稳定但不过度频繁。推荐以周或双月为间隔回看，会有新的条目和对照。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">—— 是否需要注册或登录？</div>
+      <div class="faq-a">不需要。所有内容直接开放阅读，没有账户门槛。</div>
+    </div>
+
+    <div class="notice">
+      <strong>说明：</strong> 本页所描述的内容基于站点当前的结构与方向。实际使用中请以 <a href="https://go-kaaiyun.com">开云</a> 所呈现的实时页面为准，建议先花几分钟浏览整体板块再深入阅读。
+    </div>
+
+    <div class="link-sentence">
+      <p>如果你在日常查询或整理资料时需要一个稳定的参照页，可以试试 <a href="https://go-kaaiyun.com">开云</a>——它不会替你整理书桌，但或许能帮你理清思路。</p>
+    </div>
+
+    <div class="footer-note">
+      开云 · 日常查询与对照参考 · 极简留白版
+    </div>
+  </div>
+</body>
+</html>
